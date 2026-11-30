@@ -97,7 +97,7 @@ bool main_scenario() {
                 index = (A.*searchfoo)(readLine());
                 printf("Nearest variant: %s", A.pop(index).get_name());
 
-                printf("Want to edit this book? (y - 1 / n - 0): ");
+                printf("\nWant to edit this book? (y - 1 / n - 0): ");
                 user_input = readInt(0,1);
                 if (user_input == 1){
                     ManipulateByIndex(A.pop(index));
@@ -222,7 +222,7 @@ bool main_scenario() {
 
                 if (user_input == 1){
                     printf("\n==== New Book =====\n");
-                    printf("Enter file name: ");
+                    printf("Enter file path: ");
                     const char* buffer_location = readLine();
                     bool adding_res = readBooks(A.getStructRef(), buffer_location);
                     if (!adding_res){

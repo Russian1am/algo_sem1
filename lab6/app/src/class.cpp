@@ -779,7 +779,7 @@ ST Manager::get_sort_type() const {
 }
 
 size_t Manager::searchByName(const char* input) {
-    int top_result, buffer;
+    int top_result = -1, buffer;
     size_t ret_index = 0;
     for (size_t k = 0; k < D.get_amount(); k++){
         buffer = mod(findIdentity(input, D[k].get_name()));
@@ -792,7 +792,7 @@ size_t Manager::searchByName(const char* input) {
 }
 
 size_t Manager::searchByAuthor(const char* input) {
-    int top_result, buffer;
+    int top_result = -1, buffer;
     size_t ret_index = 0;
     for (size_t k = 0; k < D.get_amount(); k++){
         buffer = mod(findIdentity(input, D[k].get_author()));
@@ -805,7 +805,7 @@ size_t Manager::searchByAuthor(const char* input) {
 }
 
 size_t Manager::searchByGenre(const char* input) {
-    int top_result, buffer;
+    int top_result = -1, buffer;
     size_t ret_index = 0;
     for (size_t k = 0; k < D.get_amount(); k++){
         buffer = mod(findIdentity(input, D[k].get_genre()));
