@@ -4,14 +4,11 @@
  */
 
 #include <iostream>
+#include <cstdlib>
 #include <ctime>
 #include <cmath>
 
 using namespace std;
-
-int rand(){
-    return rand();
-}
 
 int main()
 {
@@ -132,6 +129,9 @@ int main()
      */
 
     {
+        int N, M;
+        int **array;
+        double *averages;
 
     /**
      * Задание 2.1.
@@ -164,8 +164,8 @@ int main()
 
         {
             srand(time(0));
-            int N = rand() % 4 + 2;
-            int M = rand() % 4 + 2;
+            N = rand() % 4 + 2;
+            M = rand() % 4 + 2;
             array = new int*[N];
             int sum = 0;
             for (int i = 0; i < N; i++) {
@@ -333,7 +333,10 @@ int main()
 
             
             for (int i = 0; i < count; i++){
-                cout << array[i] << " | ";
+                if (i > 0) {
+                    cout << " | ";
+                }
+                cout << array[i];
             }
             cout << endl;
             // TODO: использовать бинарный поиск

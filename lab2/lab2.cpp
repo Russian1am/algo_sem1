@@ -34,20 +34,20 @@ int main()
      */
 
     {
-        int y1, y2, bit1, bit2, i = 31;
+        int y, bit1, bit2, i = 31;
         bool flag = 0;
         cout << "Enter number: ";
-        cin >> y1, y2;
+        cin >> y;
+        for (int k = i; k >= 0; k--){
+            bit1 = (y >> k) & 1;
+            cout << bit1 << (k == 0 ? '\n' : ' ');
+        }
         if (y == 0)
         {
-            cout << 0;
+            cout << 0 << '\n';
         }
         else
         {
-            for (int k; k < 0; k--){
-                bit1 = (k >> i) & 1;
-                cout << bit1 << endl;
-            }
             while (i != -1)
             {
                 bit2 = (y >> i) & 1;
@@ -57,7 +57,7 @@ int main()
                 }   
                 if (flag)
                 {
-                    cout << bit2 << " ";
+                    cout << bit2 << (i == 0 ? '\n' : ' ');
                 }
                 i--;
             }
@@ -97,7 +97,7 @@ int main()
                 k++;
             }
             cout << bit;
-            if (i % 4 == 0)
+            if (i % 4 == 0 && i != 0)
             {
                 cout << "  ";
             }
@@ -115,6 +115,7 @@ int main()
                 cout << "  ";
             }
         }
+        cout << '\n';
     }
 
     /**
@@ -684,7 +685,7 @@ int main()
          * присвойте его m.
          */
 
-        int m = *(**pppn)
+        int m = *(**pppn);
     }
     return 0;
 }

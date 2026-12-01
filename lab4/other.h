@@ -1,6 +1,8 @@
 #ifndef LAB4_OTHER_H
 #define LAB4_OTHER_H
 
+#include <cstddef>
+
 int inc_by_value(int value);
 void inc_by_pointer(int *value);
 void inc_by_reference(int &value);
@@ -11,7 +13,7 @@ int min_array(const int *const *a, int rows, int columns);
 int my_str_cmp(const char *a, const char *b);
 int day_of_year(int day, int month, int year, const int (*table)[12]);
 void day_of_month(int year, int number, int &day, int &month, const int (*table)[12]);
-void add_unique(int *&a, int &n, int value);
+void add_unique(int *&arr, std::size_t &size, int new_value, std::size_t &amount_of_digits);
 void print_array1(const int* arr, const int size, const int amount_of_digits);
 void print_array(const int *a, int n);
 int natural_sum(int n);

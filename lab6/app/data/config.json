@@ -14,6 +14,13 @@
                 "Genre": "Fantasy",
                 "Name": "The Lord of the Rings",
                 "Year": "1954"
+            },
+            "3": {
+                "Author": "unknown",
+                "Description": "Good one!!!",
+                "Genre": "Farrytale",
+                "Name": "Kolobok",
+                "Year": "1"
             }
         }
     },

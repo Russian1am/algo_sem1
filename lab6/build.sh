@@ -9,3 +9,5 @@ cmake --build ./app/build
 
 clear
 ./app/build/lib_program
+
+rm -rf /build

@@ -1,4 +1,5 @@
 #include "matrix.h"
+#include <cstddef>
 
 Matrix init_foo(const unsigned int M, const unsigned int N){
     Matrix object;
@@ -6,7 +7,7 @@ Matrix init_foo(const unsigned int M, const unsigned int N){
     object.m = M;
     object.n = N;
 
-    for (size_t i = 0; i < M*N; i++){
+    for (std::size_t i = 0; i < M*N; i++){
         object.data[i] = 0;
     }
 
@@ -22,7 +23,7 @@ void m_free(Matrix *A){
 
 void m_zero(Matrix *A, int m_val, int n_val){
     if (A->data == nullptr){
-        A = init_foo(m_val, n_val);
+        *A = init_foo(m_val, n_val);
         return;
     }
 
@@ -33,7 +34,7 @@ void m_zero(Matrix *A, int m_val, int n_val){
         A->data = new double[m_val * n_val];
     }
 
-    for (size_t i = 0; i < m_val*n_val; i++){
+    for (int i = 0; i < m_val*n_val; i++){
         A->data[i] = 0;
     }
 }
